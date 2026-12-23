@@ -7,7 +7,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 FIELDS = "english russian sense ref form stress usage status".split()
-VERSE = re.compile(r"(?:\\pc\s+)?\\vs p(\d+) (\d+):(\d+)\s+(.*)")
+# Uversa Press also starts a group with \pc[0.5] or \pcman[0.5], as at 17:0.2 and 20:0.2.
+VERSE = re.compile(r"(?:\\pc(?:man)?(?:\[[^]]*\])?\s+)?\\vs p(\d+) (\d+):(\d+)\s+(.*)")
 
 
 def body(text):
