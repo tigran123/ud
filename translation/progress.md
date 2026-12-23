@@ -145,12 +145,163 @@ commits. The earlier references to private proofs and inventories document
 the original reviews. The method and decisions can be read independently
 of those files. No further Russian passages were edited.
 
+## 2026-12-22 · Batch 3 · Paper 2
+
+Reviewed **2:0.1–2:7.13**, title, author, seven headings, colophon, bibliography
+and all notes. See the [paper record](papers/002.md), [style evidence](style.md#practice-in-paper-2)
+and [25 pending items, 14–38](questions.md#paper-2). Confirmed the cross-reference
+from 0:1.15 to 2:4.3 and the parallel between 1:7.3 and 2:6.8. Added 273
+observations from all 66 paragraphs, bringing the glossary to 927. Compared
+13 Russian notes with 29 current English notes, no dropped entries and no
+press variants. Both SRT proposals were rejected. No changes to the Russian
+master, approvals of the proposals, commits, pushes or publication in this batch.
+
+| Source | Revision | Material |
+|---|---|---|
+| ud | `7bab026ac9ae07a361a91135aebf45411badc061` | Clean at start, includes methodology and records. Paper 2 and cited Russian parallels. |
+| urantia-uversa-press-claude | `f2f940f0d2ac324ce7d2c399af50d292613ccc5d` | Paper 2, parallels including 54:3.2, 96:6.4, 109:6.2, 131:10.7, 142:3.22 and 180:5.2 |
+| urantia-study-edition | `0a1f0555c476ad447f27c8a585b7dfe74cd77baa` | Paper 2, historical comparison |
+| index | `cc7603f97cc3f05c0393dc467a2e571727fefd12` | Entries in tex/idx-*.tex |
+| ubsite | `d5e6ddf3cb4ef33c504c74a04362bee0ca85873c` | data/study/002.toml, SRT, KJV, Block manifest and downstream exception lists |
+
+No relevant local edits in the sibling sources. Block’s local chart
+`data/block/002.pdf`, p. 20, matches its manifest SHA-256
+`669634b41ef72aa4e8a472c1ea8c8d38fb4409b043c70c87369f1ebc09e41160`.
+The eight references in F5a agree with the chart despite the count in
+the review comment. No change to ubsite.
+
+For the 2008 edition in `../rsbu-import/tex/`, SHA-256 of concatenated
+.tex files in order 1Co, 1Jo, 1Ki, 1Pe, 1Ti, 2Ch, 2Co, 2Pe, Act, Ecc, Eph,
+Exo, Eze, Gal, Heb, Isa, Jam, Jer, Job, Joh, Lam, Mal, Mat, Oba, Psa, Rev,
+Rom, title is `4d27e97da5034b81aab8e70e96f03c1711e1e4284d791f0264305f4de4f971f0`.
+
+Checked bilingual forms, alignment in all three witnesses, blanks, grouping,
+emphasis, scripts, accents, all English anchors, note targets and whitespace.
+The printed 96:6.4 is correct. Its Russian target is blank and outside the
+present PDF. Recheck when Paper 96 is included. A three-pass proof in a fresh
+copy with `make LIST="p002 quiz"` has no overfull lines in Paper 2. The
+existing 127.7 pt warning after the quiz remains. Private proof pages 1–27
+are in `var/codex/p002.pdf`. The private parallel review `var/codex/p002.html`
+was tested at 375 and 1390 px. It includes the 54 biblical comparisons,
+the English sources and all open items. The private tables in `var/codex/p002/`
+record note anchors, origins and digests in `notes.tsv` and biblical witnesses
+in `bible.tsv`. Recheck live sources before translating the notes.
+
+## 2026-12-22 · Paper 2 · first approvals
+
+Tigran approved [items 14–18](decisions.md). Starting from ud `7bab026`,
+changed only 2:0.3, the note at 2:1.1, 2:1.3, 2:1.7 and 2:7.10. Pushed
+`9455c17b99a87d2bcd387464df6dbdce0e369f59` from a fresh clone and verified
+GitHub `main`. The shared checkout had read-only Git metadata. Its working
+file matches the commit. Check local branch status before resuming.
+
+Press and British sources are unchanged. At ubsite `73b3215` the Paper 2
+study file and KJV are unchanged from `d5e6ddf`. All 927 bilingual observations,
+66 positions, 22 group starts, 29 English anchors, emphasis, stress, scripts,
+references and whitespace passed. The three-pass proof shows the new wording
+in `var/codex/p002-9455c17.pdf`. Only the existing warning after the quiz
+remains. The survey records remain local.
+
+## 2026-12-23 · Paper 2 · second reading and items 19–43
+
+Claude (Fable 5.2) took over the review from Astra. Read the method, all records,
+the translator’s introduction and **2:0.1–2:7.13** again in parallel with
+Uversa Press. Local `main` and GitHub agreed at `9455c17`. Astra’s Paper 2
+records were still uncommitted in the working tree. They remain so and now
+include this update.
+
+Tigran ruled on [items 19–43](decisions.md). Item 37 was declined and the
+rest approved, including the pair at 2:2.7 and the new items 39–43 from the
+second reading. Twenty paragraphs of `tex/p002.tex` changed. Item 43 also
+removed one comma each at 3:2.7, 5:6.13, 9:7.3, 11:5.1, 11:6.3, 12:6.7 and
+21:6.2. Committed and pushed with the Paper 3 batch below.
+
+| Source | Revision | Material |
+|---|---|---|
+| ud | `9455c17b99a87d2bcd387464df6dbdce0e369f59` and the working tree | Paper 2, intro, parallels in Papers 0–43 |
+| urantia-uversa-press-claude | `f2f940f0d2ac324ce7d2c399af50d292613ccc5d` | Paper 2 and all aligned paragraphs of Papers 0–43, 195 and 196 |
+| urantia-study-edition | `0a1f0555c476ad447f27c8a585b7dfe74cd77baa` | Not reread |
+| index | `cc7603f97cc3f05c0393dc467a2e571727fefd12` | Not reread |
+| ubsite | `73b32150e7fc54d3534360ab00acda608219b0e3` | `data/study/002.toml` unchanged since `73b3215` |
+
+The 2008 Synodal files have the digest recorded for Batch 3. Read Galatians 6:7,
+James 1:17 and Malachi 3:6 there.
+
+**Checks.** The bilingual checker passes with 937 observations and 172 Foreword
+positions. Fourteen glossary rows follow the new wording and ten record new
+choices. Paper 2 has 66 positions and no blanks. `git diff --check` is clean.
+A three-pass proof with `make LIST="p002 p003 p005 p009 p011 p012 p021 quiz"`
+in a fresh copy of `9455c17` plus the seven edited papers gives 275 pages.
+Its 17 overfull lines are identical to those of the unedited text built the
+same way. The italic phrases are on page 10 and the revised Galatians note
+on page 11 of `var/codex/p002-items-19-43.pdf`.
+
+**Checker.** The verse pattern in `check.py` now accepts `\pc[0.5]` and
+`\pcman[0.5]`, which start 30 press paragraphs in Papers 17, 20, 99, 104,
+118, 128 and 184. The ordered references of ud and the press then agree in
+every paper except three untranslated ones. ud divides 48:6 into 37 positions
+against 26, 122:9 into 28 against 5, 144:3 into 23 against 13 and 144:5 into
+102 against 2. Settle the numbering when those papers are translated.
+Compare `../ubsite/tests/known-tr-numbering.tsv`.
+
+**Extent.** Papers 0–40 are complete. Paper 41 runs to 41:3.10 and Paper 43
+to 43:7.5. Papers 195 and 196 have 195:0.1–3 and 196:0.1–4. Every other
+paper has the placeholder «Бла-бла...» at its first position, which the
+parser counts as text.
+
+**Scope.** From Paper 3 onward raise only verifiable errors and strong doubts.
+See the [decision](decisions.md) and section 6 of the method.
+
+## 2026-12-23 · Batch 4 · Paper 3
+
+Read **3:0.1–3:6.9**, title, author, six headings, colophon and notes in
+parallel with Uversa Press `f2f940f`, with ud at `9455c17` plus the pending
+Paper 2 edits. See the [paper record](papers/003.md) and
+[items 44–54](questions.md#paper-3). Nine items concern Paper 3. Item 53
+extends the comma rule of item 43 to four more places and item 54 lists
+three slips in Papers 11 and 19 found by a mechanical sweep of Papers 0–43.
+Tigran approved all of them except item 50, which he declined. Sixteen
+paragraphs of Paper 3 changed, besides 5:1.9, 11:5.6, 19:4.6, 19:5.6 and 41:0.2.
+
+On Tigran’s instruction the approved wording was committed directly in this
+checkout and pushed to GitHub `main`, where the tip was verified at
+`40b035d38b48d2d8a3fe6f3a188faf5a70de7a00`.
+
+| Commit | Content |
+|---|---|
+| `32903cb` | Paper 2, items 19–36 and 38–43, twenty paragraphs |
+| `0baae25` | Paper 3, items 43–49 and 51–53, sixteen paragraphs |
+| `40b035d` | Commas and slips in Papers 5, 9, 11, 12, 19, 21 and 41, items 43, 53 and 54 |
+
+A three-pass proof of the nine edited papers with the quiz in a fresh copy
+gives 313 pages and no errors. Its 22 overfull lines are identical to those
+of the unedited text built the same way. Private proof in
+`var/codex/p002-p003-items-19-54.pdf`. The records, the checker fix and the
+concordance follow in separate commits.
+
+All 68 positions align and none is blank. Press alone starts a group at
+3:2.12 and 3:5.6. Thirteen Russian notes stand beside 32 live English notes
+at ubsite `73b3215`, last changed in `aa1b9f7`. The four cross-references
+in the note at 3:2.3 are correct. The biblical quotations were read against
+the English only, except Psalm 102:14 in the 2008 Synodal text. The English
+notes and the remaining biblical comparisons belong to the note pass.
+
+Added 41 glossary rows for the terms examined, including the parallels at
+4:1.2, 22:3.4, 23:2.21 and 35:2.3–8. The checker passes with 978 observations.
+Tigran left the form of the vocabulary to Claude. From this paper the
+aligned paragraphs are searched with `translation/concord.py` and the
+glossary keeps examined terms only. See the [decision](decisions.md).
+
+The sweep looked for tripled letters, a rare word differing from a frequent
+one by a doubled or swapped letter, mixed Cyrillic and Latin, repeated words
+and stray spaces before punctuation. It cannot find errors of agreement.
+
 ## Next batch
 
-Study **Paper 2** from 2:0.1. Include title, author, headings, notes and colophon.
-Revisit 2:4.3 from 0:1.15 and 2:6.8 from 1:7.3. Compare *justice*, *mercy* and
-*goodness* with 0:1.17 and 1:4.4–5, and *apparently* with 1:7.4. Record new
-evidence, variants, doubts, proposed notes, decisions, revisions and next passage.
+No item is open. The next survey starts with **Paper 4, 4:0.1**.
+*Encircuits* at 3:1.11 already agrees with 2:2.6. The three constraints at
+3:2.12–14 keep «праведность» and «правосудие» as at 2:3–4. Revisit *bestowal*
+at 5:5.1 and 5:5.5 alongside 2:5.10 and item 49.
 
 Continue in batches of one or two through 40, then the translated portions of 41, 43,
 195 and 196. Include Russian titles, headings and author designations in otherwise

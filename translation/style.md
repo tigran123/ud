@@ -96,3 +96,43 @@ the words back. Compare the rendered script and logical word order before
 copying Hebrew from a live English note. Keep explicit stress in «признаю́т»,
 «самого́», «вре́менной» and «во́ды». In 1:4.3 «вре́менной» describes duration,
 while 1:4.5 glosses «темпоральным» in opposition to «вечным».
+
+## Practice in Paper 2
+
+**Technical usage and biblical language.** Follow the sequence of definitions
+before choosing a Russian equivalent. «Праведность» grounds the opening
+«Бог праведен» in §3. «Правосудие» and «милосердие» together give the human
+experience of «справедливость» in 2:4.4. Compare the explicit parenthesis at
+10:6.3. In the chain of quotations at 2:4.1 *mercy* also gives «милость» and
+*mercies* gives «милостей». At 2:7.11 *social equity* gives «социальная
+справедливость». At 2:5.10 «дарование» names the gift of the Adjusters and
+«жизнь посвящения» the life of Michael. Preserve the distinctions in the argument and check the
+register of each quotation. See the [paper record](papers/002.md).
+
+**Repeated words and emphasis.** Both *Truth Spirit* (2:0.3) and *Spirit of
+Truth* (2:7.6) give «Дух Истины». For *apparently*, «кажется» at 2:1.1 and
+2:7.2 introduces an observer’s impression. At 2:2.3 «на видимом уровне»
+is paired with «поверхностно». The conditional at 2:6.8 has «по-видимому»,
+as at 1:7.4. In 2:6.4
+the two small words *like* and *as* carry the argument about fatherhood.
+Their separate emphases fall on «подобно» and «будучи». In 2:7.7 «она»
+follows «частица», as the translator’s gloss confirms.
+
+**Stress and sense.** Keep «само́й» and «самого́» (2:1.7), «веде́нии»
+of affairs (2:2.1), «вре́менному» for limited duration (2:3.5), «ви́дение»
+for a vision of morality (2:7.10) and «бо́льшими» for larger realities
+(2:7.12). Compare «вре́менной» at 1:4.3.
+
+## Practice in Paper 3
+
+**Giving and dedication.** A gift from God gives «дар», «дарование» or
+«дарение» (3:1.8, 3:1.9, 3:4.1–4). «Посвящение» belongs to the bestowal
+life of a Son (3:6.7). Tigran confirmed this in items 28 and 49.
+
+**Lists.** The three limits at 3:2.12–14 and the nine questions at 3:5.6–14
+are set with `\li`. Each item keeps the grammatical form the introductory
+sentence requires. The emphasized virtue comes first, then its gloss after
+a dash, then «Тогда».
+
+**Speaker’s reserve.** Keep «мы искренне сомневаемся» (3:0.3), «по-видимому»
+(3:1.9), «мы не до конца уверены» (3:3.4), «я не знаю» and «я думаю» (3:6.6).
