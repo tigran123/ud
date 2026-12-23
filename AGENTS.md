@@ -100,9 +100,13 @@ Use the following questions to test the reading.
 
 1. Identify names, orders of beings, defined concepts, recurring arguments,
    scientific terms, biblical language and idioms. Search both directions.
-   For example, `rg -i 'power|мощь|могущество' translation/glossary.tsv`.
-   Search the two TeX corpora too, allowing for inflection, stress marks,
-   compounds and intervening markup. The survey is incomplete.
+   The translated paragraphs are the full record of Tigran’s usage.
+   `python3 translation/concord.py 'patrol\w*'` prints each occurrence with
+   the Russian beside it. Add `-r` to search the Russian, and `-e` with a
+   second expression to mark the paragraphs that lack the expected wording.
+   Allow for inflection, stress marks and compounds. Check the raw TeX for
+   notes and markup, which the concordance leaves out. Then consult the
+   glossary, e.g. `rg -i 'power|мощь|могущество' translation/glossary.tsv`.
 2. Look for an explicit definition or translator’s gloss, then compare the
    same construction elsewhere, including passages beyond the current batch.
    Follow the index and search for counterexamples. Record the evidence
@@ -118,12 +122,16 @@ Use the following questions to test the reading.
    an edit. The ruling «смерть во плоти» for *mortal death* leaves *natural
    death* and *physical death* distinct. A local approval applies to its
    stated scope.
-5. Record each attestation as a UTF-8 tab-separated row in
-   [glossary.tsv](translation/glossary.tsv). In order, use `english` (printed
-   phrase without TeX), `russian` (lookup form), `sense`, `ref`, `form`
-   (actual inflected Russian), `stress` (only explicit evidence), `usage`
-   (exceptions and parallels) and `status` (`observed`). Keep alternative
-   senses visible. Update attestations when the master changes.
+5. Keep [glossary.tsv](translation/glossary.tsv) for what a search cannot
+   show: the terms examined for a question or ruling with their parallels,
+   defined terms, distinct senses, exceptions and explicit stress. Papers
+   0–2 were entered paragraph by paragraph. From Paper 3 the concordance
+   supplies the remaining attestations. Each row is UTF-8 and tab-separated.
+   In order, use `english` (printed phrase without TeX), `russian` (lookup
+   form), `sense`, `ref`, `form` (actual inflected Russian), `stress` (only
+   explicit evidence), `usage` (exceptions and parallels) and `status`
+   (`observed`). Keep alternative senses visible. Update attestations when
+   the master changes.
 
 **Conventions to check in context**
 
@@ -189,6 +197,12 @@ Put evidence in `translation/papers/NNN.md` and give each proposal a stable
 number in `translation/questions.md`. Group related items for reading while
 keeping them independently decidable. For each item give Tigran enough
 information to decide without reopening the sources.
+
+**What to raise.** Bring Tigran verifiable errors and strong doubts about the
+meaning. Keep stylistic alternatives and optional notes in the paper record
+unless he asks for them. Propose the smallest change that restores the reading
+and leave the rest of his sentence as it is. When the same construction recurs
+across papers, ask for one ruling and list the affected references.
 
 1. **Location and text.** Give the paragraph, a link to the Russian source,
    the relevant English and the current Russian in sufficient context.

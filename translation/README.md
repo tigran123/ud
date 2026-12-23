@@ -11,11 +11,32 @@ edition, assess a proposed change, translate new sections and verify the result.
 | [Decisions](decisions.md) | Tigran’s rulings, their scope and the changes made |
 | [Style](style.md) | The translator’s stated conventions and observed practice |
 | [Paper records](papers/) | Section readings, parallels, edition differences and individual notes. See the [Foreword](papers/000.md) and [Paper 1](papers/001.md). |
-| [Glossary](glossary.tsv) | Attested English and Russian forms in context |
+| [Glossary](glossary.tsv) | Examined terms, senses, exceptions and stress, with their parallels |
+| [Concordance](concord.py) | Every translated paragraph in which a phrase occurs, English beside Russian |
+
+## Searching the translation
+
+The translated paragraphs are the full record of usage. Run from the ud root.
+
+```sh
+python3 translation/concord.py 'patrol\w*'
+python3 translation/concord.py -r 'дарован\w+ себя' -p 0-10
+python3 translation/concord.py 'eventual(ly)?\b' -e 'в конце концов|в итоге|в конечном' -l
+```
+
+The first prints each English occurrence with the Russian at the same relative
+position in the paragraph. `-r` searches the Russian side, `-p` limits the
+papers, `-f` prints the whole paragraph and `-l` only the references. With
+`-e` each hit is marked `+` or `-` according to whether the other side has
+the expected wording, which shows the outliers. Untranslated paragraphs are
+skipped. Notes and markup are left out, so check the TeX source as well.
+The press checkout defaults to `../urantia-uversa-press-claude`.
 
 ## Using the glossary
 
-[glossary.tsv](glossary.tsv) is UTF-8, one observation per line, with literal tabs and no quoting.
+[glossary.tsv](glossary.tsv) records what a search cannot show: terms examined for a question or
+ruling, defined terms, distinct senses, exceptions and stress. The Foreword and Papers 1–2 were
+entered paragraph by paragraph. It is UTF-8, one observation per line, with literal tabs and no quoting.
 Search either language, e.g. `rg -i 'power|мощь|могущество' translation/glossary.tsv`.
 Read all matching senses. Each record supplies
 
