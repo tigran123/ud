@@ -67,7 +67,8 @@ Account for illustrations and headings that occupy a numbered position.
 For example, the Russian heading «БЛАГОДАРНОСТЬ» accounts for 0:12.10.
 
 **Align by reference.** One verse occupies one source line. `\vs p041 4:1`
-means 41:4.1. Compare ordered references and section counts, checking for
+means 41:4.1. `python3 translation/parallel.py 41` prints each English
+paragraph above the Russian source with its notes and markup. Compare ordered references and section counts, checking for
 duplicates, omissions, unexpected empty text and deliberate placeholders.
 Separate running text from notes and layout for comparison, then return to
 the original TeX to check grouping (`\pc`), emphasis, punctuation, stress
@@ -202,7 +203,9 @@ information to decide without reopening the sources.
 meaning. Keep stylistic alternatives and optional notes in the paper record
 unless he asks for them. Propose the smallest change that restores the reading
 and leave the rest of his sentence as it is. When the same construction recurs
-across papers, ask for one ruling and list the affected references.
+across papers, ask for one ruling and list the affected references. Where a
+translator’s note explains a reading, the reading is deliberate. At 3:6.4
+Tigran confirmed «закону-Создателю» as his note explains it.
 
 1. **Location and text.** Give the paragraph, a link to the Russian source,
    the relevant English and the current Russian in sufficient context.

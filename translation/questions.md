@@ -256,6 +256,31 @@ errors and strong doubts are raised.
 52. **[3:1.12](../tex/p003.tex#L24) · Approved.** «Отец не удаляется в
     уединение из-за того, что им пренебрегли».
 
+## Paper 4
+
+Tigran approved items 55–59 on 2026-12-23, committed in `c18b7b2`. The
+[paper record](papers/004.md) has the reading, the parallels and the
+observations kept back.
+
+55. **Paper 4 · Spelling and agreement · Approved.**
+    - [4:1.7](../tex/p004.tex#L18) «…с кажущимся случайным слаженным
+      взаимодействием сил, энергий, интеллектов и духов, которое не могу
+      удовлетворительно объяснить». What the speaker cannot explain is
+      the interaction.
+    - [4:5.7](../tex/p004.tex#L58) «изображены» and «Сыном Создателем,
+      обитавшим на Урантии».
+56. **[4:2.1](../tex/p004.tex#L25) · Approved.** «…в соответствии с локальными
+    задачами, целями и планами конечных проектов эволюционного развития»
+    for *the local objects, aims, and plans*.
+57. **[4:1.10](../tex/p004.tex#L21) and [12:6.7](../tex/p012.tex#L88) · Approved.**
+    «…координацией внешне не связанных между собой вселенских событий» and
+    «при внешне однородной причинности» for *apparently*, in place of «явно».
+    Compare the rulings at 1:7.4 and 2:6.8.
+58. **[4:4.5](../tex/p004.tex#L46) · Approved.** «От начала и до конца —
+    вечно — бесконечный Бог является *Отцом*» for *First and last*.
+59. **[4:1.2](../tex/p004.tex#L13) · Approved.** «…Провидение осуществляло
+    план прогрессивной эволюции» for *has been working out the plan*.
+
 ## Patterns across papers
 
 43. **Comma before «и что» · Approved.** Two «что» clauses that depend on the

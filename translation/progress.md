@@ -296,12 +296,44 @@ The sweep looked for tripled letters, a rare word differing from a frequent
 one by a doubled or swapped letter, mixed Cyrillic and Latin, repeated words
 and stray spaces before punctuation. It cannot find errors of agreement.
 
+## 2026-12-23 · Batch 5 · Paper 4
+
+Read **4:0.1–4:5.8**, title, author, five headings, colophon and notes in
+parallel with Uversa Press `f2f940f`, with ud at `7519440`. See the
+[paper record](papers/004.md) and [items 55–59](questions.md#paper-4).
+Item 57 also covers 12:6.7. Tigran approved all five. Six paragraphs of
+Paper 4 and 12:6.7 changed in `c18b7b2`.
+
+All 47 positions align and none is blank. Group starts agree. Seven Russian
+notes stand beside 27 live English notes at ubsite `73b3215`, last changed
+in `aa1b9f7`. The three notes on coined words agree with the English ones.
+The biblical quotations were read against the English only. Added 24
+glossary rows for the terms examined. The checker passes with 1002
+observations. A three-pass proof of Papers 4 and 12 with the quiz gives
+155 pages, no errors and the same six overfull lines as the unedited text.
+Private proof in `var/codex/p004-items-55-59.pdf`.
+
 ## Next batch
 
-No item is open. The next survey starts with **Paper 4, 4:0.1**.
-*Encircuits* at 3:1.11 already agrees with 2:2.6. The three constraints at
-3:2.12–14 keep «праведность» and «правосудие» as at 2:3–4. Revisit *bestowal*
-at 5:5.1 and 5:5.5 alongside 2:5.10 and item 49.
+**State at the end of 2026-12-23.** Papers 0–4 are surveyed and every item
+through 59 is ruled on. Nothing is open. GitHub `main` is at `7519440`.
+The Paper 4 commits are local only. Tigran has not yet asked for them to be
+pushed. Ask him before pushing.
+
+The next survey starts with **Paper 5, 5:0.1**. He asked to resume there in
+a new session. Revisit *bestowal* at 5:5.1, «посвящению Настройщиков», and
+5:5.5, «дар Настройщиков», in the light of items 28 and 49.
+
+**Working order for a paper.** Run `python3 translation/parallel.py N` and
+read every paragraph. Test each doubtful word with `translation/concord.py`
+before raising it. Give Tigran only verifiable errors and strong doubts,
+each as the present wording, the proposed wording and one line of reason.
+He rules by item number. Apply the approved wording, update the glossary
+rows that cite changed forms, run the checker, build a proof in a fresh
+copy and compare its overfull lines with a build of the unedited text.
+Commit the Russian text separately from the records. The mechanical sweep
+for tripled and doubled letters, mixed alphabets, repeated words and stray
+spaces already covers Papers 0–43, 195 and 196.
 
 Continue in batches of one or two through 40, then the translated portions of 41, 43,
 195 and 196. Include Russian titles, headings and author designations in otherwise

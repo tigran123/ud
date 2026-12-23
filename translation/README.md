@@ -13,6 +13,7 @@ edition, assess a proposed change, translate new sections and verify the result.
 | [Paper records](papers/) | Section readings, parallels, edition differences and individual notes. See the [Foreword](papers/000.md) and [Paper 1](papers/001.md). |
 | [Glossary](glossary.tsv) | Examined terms, senses, exceptions and stress, with their parallels |
 | [Concordance](concord.py) | Every translated paragraph in which a phrase occurs, English beside Russian |
+| [Parallel text](parallel.py) | One paper for reading, each English paragraph above the Russian source |
 
 ## Searching the translation
 

@@ -223,6 +223,18 @@ Paper 3 onward.
 - **54 · sweep** «Восток-запад, следующая» (11:5.6), «расследования» (19:4.6)
   and «Вдохновлённым Духам» (19:5.6).
 
+## 2026-12-23 · Paper 4 · items 55–59 approved by Tigran · `c18b7b2`
+
+- **55 · slips** «Взаимодействием …, которое не могу … объяснить» (4:1.7),
+  «изображены» and «обитавшим» (4:5.7).
+- **56 · 4:2.1** «Локальными задачами, целями и планами». *Objects* in the
+  sense of objectives is «задачи». An object of worship stays «объект».
+- **57 · 4:1.10, 12:6.7** «Внешне» for *apparently* where the appearance
+  is set against what is the case. No «явно» for *apparently* remains in
+  Papers 0–43.
+- **58 · 4:4.5** «От начала и до конца — вечно» for *First and last—eternally*.
+- **59 · 4:1.2** «Осуществляло план» for *has been working out the plan*.
+
 ## 2026-12-23 · Recording the vocabulary
 
 Asked whether to continue the paragraph-by-paragraph glossary, Tigran left
